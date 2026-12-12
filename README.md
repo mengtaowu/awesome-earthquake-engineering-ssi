@@ -61,6 +61,7 @@ Curated by **[Dr. Mengtao Wu (`吴孟桃`)](https://mengtaowu.com)** · Sichuan 
 | **[OpenSees / OpenSeesPy](https://opensees.berkeley.edu/)** | Nonlinear SSI, liquefiable sand constitutive models (`PDMY02`, `PM4Sand`), underground metro stations, and structural fragility (`非线性土–结相互作用、砂土液化本构与地下/地上结构易损性有限元框架`). |
 | **[DEEPSOIL (UIUC)](https://deepsoil.cee.illinois.edu/)** | 1D equivalent-linear and time-domain nonlinear pore-pressure effective-stress site response (`一维等效线性化与时域非线性孔压有效应力场地反应分析平台`). |
 | **[`seismic-design-spectra`](https://github.com/mengtaowu/seismic-design-spectra)** | Pure-Python Nigam–Jennings spectra, GB 50011 / ASCE 7-22 / EC8 design spectra, 1D SH transfer matrix ($V_{S30}$ & GB class), Ricker $-2\rho c v$ boundary tractions & wind-turbine SSI (`工程抗震规范反应谱、一维场地传递矩阵与风电 SSI 模态内核`). |
+| **[`pile-barrier-bragg-calculator`](https://github.com/mengtaowu/pile-barrier-bragg-calculator)** | Classical Bragg & 1D Kronig–Penney / Bloch–Floquet stopband and multi-row insertion-loss sizing tool for periodic wave barriers (`周期排桩/隔振沟屏障布拉格带隙与多排衰减初选速算脚本`). |
 | **[GSI Global Network (`gsi-global.org`)](https://www.gsi-global.org/)** | Geotechnical Seismic Isolation (GSI) research network on rubber–soil mixtures (RSM) and foundation dissipation (`H.-H. Tsang 教授发起：国际岩土隔震与橡胶–砂混合料 RSM 减隔震网络`). |
 | **[USGS `gmprocess`](https://github.com/usgs/gmprocess)** | Automated strong-motion waveform filtering, baseline correction, and intensity metrics (`USGS 强震记录自动化滤波、基线校正与强度指标计算库`). |
 | **[JDCUI Suite (`jdcui.com`)](https://www.jdcui.com/)** | Ground-motion parameters (`GMP`), design spectra (`SPECTR`), record selection, and pulse synthesis (`工程抗震选波调幅、反应谱与近断层脉冲合成实用工具集`). |
@@ -75,6 +76,7 @@ Curated by **[Dr. Mengtao Wu (`吴孟桃`)](https://mengtaowu.com)** · Sichuan 
 | **[IEA / NREL 5-MW, 10-MW & 15-MW Turbines](https://github.com/IEAWindTask37/IEA-15-240-RWT)** | Official tapered steel tower, monopile, and rotor–nacelle assembly (RNA) structural definitions (`国际能源署与 NREL 标准 5MW / 10MW / 15MW 基准风机塔筒、单桩与机舱模型库`). |
 | **[QBlade CE (TU Berlin)](https://qblade.org/)** | Aero-structural modal/time-domain FEM wind-turbine dynamics and offshore wave excitation (`柏林工业大学风力机气动–结构有限元模态与波浪激励平台`). |
 | **[DNV-ST-0126 & IEC 61400](https://www.dnv.com/energy/standards-guidelines/)** | Design standards for wind-turbine support structures, soil–pile springs, and `1P / 3P` resonance avoidance (`风电支撑结构设计、桩–土相互作用及 1P/3P 共振避让国际规范`). |
+| **[`wind-turbine-ssi-impedance`](https://github.com/mengtaowu/wind-turbine-ssi-impedance)** | Zero-dependency calculator for Gazetas (1991) dynamic foundation impedance, Arany (2017) monopile coupled stiffness, and public NREL 5-MW DNV `1P / 3P` SSI shift (`基于公开手册与规范的风电基础动力阻抗及单桩 SSI 自振频率折减速算工具`). |
 
 ---
 
